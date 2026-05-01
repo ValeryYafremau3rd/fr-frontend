@@ -1,0 +1,10 @@
+button {
+    font-size: 1vw;
+    width: 100%;
+}
+
+@media (max-width: 1024px) { 
+    button {
+        font-size: 2vw;
+    }
+ }
